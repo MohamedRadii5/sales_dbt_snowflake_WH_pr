@@ -144,36 +144,6 @@ dbt test --select gold          # Gold layer only
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Snowflake account and a database named `SALES_DB`
-- Python 3.9+
-- dbt-snowflake
-
-### Setup
-
-```bash
-# 1. Clone the repo
-git clone <your-repo-url>
-cd sales_warehouse
-
-# 2. Create a virtual environment and install dependencies
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install dbt-snowflake
-
-# 3. Configure your Snowflake connection in ~/.dbt/profiles.yml
-
-# 4. Create the schemas in Snowflake
-#    CREATE SCHEMA IF NOT EXISTS SALES_DB.BRONZE;
-#    CREATE SCHEMA IF NOT EXISTS SALES_DB.SILVER;
-#    CREATE SCHEMA IF NOT EXISTS SALES_DB.GOLD;
-
-# 5. Verify the connection
-dbt debug
-```
-
 ### Run the project
 
 ```bash
