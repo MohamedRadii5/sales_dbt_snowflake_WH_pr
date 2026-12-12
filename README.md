@@ -53,7 +53,6 @@ ERP_PX_CAT_G1V2   ──►  stg_ERP_PX_CAT_G1V2   ─┴──►  dim_products
 CRM_SALES_DETAILS ──►  stg_CRM_SALES_DETAILS ───────────────────────┘
 ```
 
-> 📸 *Add a screenshot of the dbt lineage graph here:* `![Lineage](Docs/data linage.png.png)`
 
 ---
 
